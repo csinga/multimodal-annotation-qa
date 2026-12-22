@@ -1,0 +1,73 @@
+{
+  "objects": [
+    {
+      "label": "bus",
+      "box": [
+        5,
+        5,
+        55,
+        36
+      ]
+    },
+    {
+      "label": "stop",
+      "box": [
+        60,
+        3,
+        72,
+        25
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "label": "stop",
+      "box": [
+        59,
+        3,
+        72,
+        25
+      ]
+    },
+    {
+      "label": "bus",
+      "box": [
+        5,
+        8,
+        55,
+        35
+      ]
+    },
+    {
+      "label": "bus",
+      "box": [
+        7,
+        5,
+        55,
+        39
+      ]
+    }
+  ],
+  "duration_s": 8,
+  "transcript": "Bonjour tout le monde. Welcome to school.",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": "Bonjour tout le monde",
+      "language": "fr"
+    },
+    {
+      "start": 2.9,
+      "end": 5,
+      "text": "Welcome to class",
+      "language": "en"
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "text": "bell",
+      "language": "sound"
+    }
+  ]
+}
